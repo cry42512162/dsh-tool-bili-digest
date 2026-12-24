@@ -1,0 +1,58 @@
+{
+  "name": "dsh-tool-bili-digest",
+  "version": "1.9.0",
+  "description": "B站抓取插件：DSH 侧栏三页签 UI、官方扫码登录、视频/动态/专栏/UP主/关键词抓取、AI 总结与字幕、全量楼中楼评论树、高频弹幕 TOP10、账号足迹与跨视频雷同评论分析。",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "bilibili",
+    "b站",
+    "comments",
+    "danmaku",
+    "subtitles",
+    "sidebar"
+  ],
+  "license": "MIT",
+  "author": "cry42512162",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cry42512162/dsh-tool-bili-digest.git"
+  },
+  "homepage": "https://github.com/cry42512162/dsh-tool-bili-digest#readme",
+  "bugs": {
+    "url": "https://github.com/cry42512162/dsh-tool-bili-digest/issues"
+  },
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*": "./locale/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "engine",
+    "locale",
+    "docs",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "inject": [],
+      "external": ["react"]
+    }
+  }
+}

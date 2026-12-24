@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Bilibili Scraper · bili-digest",
+    "description": "Click 「B站抓取」 in the DSH sidebar to open a three-tab panel. Scrape videos, dynamics, articles, UP spaces and keywords with optional AI summaries, subtitles, top-10 danmaku (exact counts plus normalized merged counts) and hot / full / custom comments. Every thread is expanded to all nested replies and rendered as a tree, with Markdown and structured JSON output. Articles can be body-only, body + comments or comments-only. Account footprint filters a UID's main and nested comments across chosen video lists, keyword results or an UP's uploads — Bilibili exposes no site-wide comment-history API, so results cover only the selected scope. Duplicate comments compares multiple videos by normalized exact text and optional near-duplicate clustering. The danmaku ranking uses the live pool and may contain fewer items than the video reports. Sign in with Bilibili's official QR flow; credentials stay on this machine at ~/.dsh/bilibili_credentials.json. The plugin needs network access, contacts Bilibili only when you run a task, and writes output to the chosen directory (default when empty). Disabling it removes the sidebar entry and the original bili_* tools and stops a running task.",
+    "detail": "docs/DETAIL.md"
+  }
+}
